@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <title>Escuela de Conductores CR</title>
+
+        
+</head>
+
+<body>
+    <div id="contenido">
+        
+        <header>
+            
+                <a href="#casa" class="logo-header"> <img src="CRlogo.png" alt="Logo de la escuela"> </a>
+           
+            <nav class="menu"> 
+                    <a href="#cursos" class="texto-header">Cursos</a>
+                    <a href="#redes" class="texto-header">Horarios</a>   
+                    <a href="#contacto" class="texto-header">Contacto</a>
+            </nav>
+        </header>
+
+
+        
+
+        <div class="cursos-body">
+
+            <div class="banner">
+                <h1>Escuela de Conductores CR</h1>  
+                <p>Aprende a manejar de forma segura, rápida y profesional con nosotros.</p>
+                <img src="CR-logo-remove.png" class="logo-pagina" alt="cr-logo" width="150px">
+                    
+            </div>
+            
+            <div class="cursos">
+                <h2>Nuestros Cursos</h2> 
+            </div>
+
+            <div class="cursos-cards">
+            
+
+            <div class="card">
+                <h3>🚗 Curso Normal</h3>
+                <p>Está diseñado para quienes desean aprender a conducir de manera progresiva y sin presión. Incluye clases teóricas y prácticas distribuidas en horarios flexibles, permitiendo al alumno adquirir confianza y habilidades a su propio ritmo.</p>
+            </div>
+
+            <div class="card">
+                <h3>⚡ Curso Semi-Intensivo</h3>
+                <p>Combina una formación más rápida con la profundidad necesaria para aprender correctamente. Las clases se realizan con mayor frecuencia durante la semana, acelerando el proceso sin dejar de lado la calidad de la enseñanza.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔥 Curso Intensivo</h3>
+                <p>Orientado a quienes buscan aprender en el menor tiempo posible. Se realizan clases continuas y concentradas, permitiendo una preparación rápida, eficiente y enfocada en obtener la licencia lo antes posible.</p>
+            </div>
+
+        </div>
+
+        </div>
+        
+        <div class="slider">
+            <img src="foto-slider.jpg" class="slide active" alt="cr-logo">
+            <img src="collage-cr.png" class="slide" alt="cr-logo">
+            <img src="auto-practica.jpg" class="slide" alt="cr-logo">
+        </div>
+        
+        <div class="agenda-hora">
+            <h2>Agenda tu hora</h2>
+            <p>¿Tienes dudas o quieres empezar a manejar? ¡Escríbenos directo a nuestro WhatsApp!</p>
+        </div>
+        <div class="contacto">
+            <a id="contacto" href="https://wa.me/56977443044?text=Hola,%20quiero%20agendar%20una%20hora%20para%20tomar%20clases%20de%20manejo." target="_blank"
+            class="boton-wsp">¡Agendar hora por WhatsApp!
+            </a>
+        </div>
+
+
+        <footer class="footer">
+
+            <div class="footer-grid">
+
+                <!-- MAPA -->
+                <div id="redes" class="mapa">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3328.789037775413!2d-70.695931824309!3d-33.45480237338776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c48ad208708f%3A0xd325a7dc5c85e689!2sCr%20-%20Escuela%20de%20Conductores!5e0!3m2!1ses-419!2scl!4v1774927146086!5m2!1ses-419!2scl" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <!-- INFO DERECHA -->
+                <div class="footer-info">
+
+                    <h3>ENCUÉNTRANOS</h3>
+
+                    <p><i class="fas fa-map-marker-alt"></i> Av.Libertador Bernardo O'Higgins 4216, Estación Central, Chile, 8320000</p>
+
+                    <p><i class="fas fa-clock"></i> Lunes a Viernes: 09:00 - 20:00 hrs</p>
+                    <p><i class="fas fa-clock"></i> Sábados: 09:00 - 15:00 hrs</p>
+
+                    <p><i class="fas fa-phone"></i> 2 3254 9250</p>
+
+                    <p><i class="fab fa-whatsapp"></i> +56 9 7744 3044</p>
+                    
+                    <p><i class="fas fa-envelope"></i> crconductores@hotmail.com</p>
+
+                </div>
+
+            </div>
+
+            <div class="redes-sociales">
+                <a href="https://www.facebook.com/profile.php?id=100051532796511" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.instagram.com/escueladeconductoresCR" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://practicatest.cl/escuela/escuela-de-conductores-c-r-en-estacion-central/ZpuR" target="_blank">
+                    <i class="fas fa-car"></i>
+                </a>
+            </div>
+            <p style="text-align:center;">Síguenos en redes sociales</p>
+
+</footer>
+        
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            let index = 0;
+            const slides = document.querySelectorAll(".slide");
+
+            function mostrarSlide() {
+                slides.forEach(slide => slide.classList.remove("active"));
+                slides[index].classList.add("active");
+
+                index++;
+                if (index >= slides.length) {
+                    index = 0;
+                }
+            }
+
+            setInterval(mostrarSlide, 3000);
+        });
+    </script>
+</body>
+
+</html>
